@@ -1,3 +1,7 @@
+![GitHub release](https://img.shields.io/github/v/release/ShahzebNehvi/winget-upgrade-manager)
+![Python](https://img.shields.io/badge/python-3.6+-blue.svg)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 # Winget Upgrade Manager
 
 A smart, interactive package upgrade manager for Windows Package Manager (winget). Track what's changed since your last check and selectively upgrade packages with a clean, user-friendly interface.
